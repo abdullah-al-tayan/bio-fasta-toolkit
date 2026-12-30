@@ -1,0 +1,16 @@
+[project]
+name = "bio-fasta-toolkit"
+version = "0.2.0"
+description = "Lightweight Python stdlib CLI for FASTA/FASTQ sequence stats, k-mers, motifs, and 6-frame ORF scanning"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+biofasta = "biofasta.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
